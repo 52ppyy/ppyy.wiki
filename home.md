@@ -2,7 +2,7 @@
 
 ********### **手机浏览器请点击底部菜单按钮，收藏网址或添加书签，永不丢失！**
 
-2018年8月1日啪啪影院最新地址： ^[ppyy67.com](https://ppyy67.com)^^[ppyy68.com](https://ppyy68.com)^^[ppyy69.com](https://ppyy69.com)^^
+2018年11月27日啪啪影院最新地址： ^[ppyy111.com](http://ppyy111.com)^^[ppyy101.com](https://ppyy101.com)^^[ppyy102.com](https://ppyy102.com)^^
 
 如以上网址无法打开，请发送任意邮件到：ppyydz@gmail.com 获取最新地址!
 
